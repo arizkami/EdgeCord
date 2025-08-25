@@ -1,0 +1,59 @@
+{
+  "windowStyle": "native",
+  "channel": "stable",
+  "transparency": "none",
+  "audio": {
+    "audioBackend": "pipewire",
+    "autogain": false,
+    "noiseSuppression": false,
+    "echoCancellation": false
+  },
+  "minimizeToTray": true,
+  "startMinimized": false,
+  "dynamicIcon": false,
+  "trayIcon": "default",
+  "spellcheck": true,
+  "hardwareAcceleration": true,
+  "performanceMode": "none",
+  "skipSplash": false,
+  "inviteWebsocket": true,
+  "disableAutogain": false,
+  "useLegacyCapturer": false,
+  "customTitlebar": false,
+  "mobileMode": false,
+  "tts": true,
+  "smoothScroll": true,
+  "autoScroll": false,
+  "fastStart": false,
+  "disableHttpCache": false,
+  "customJSBundle": "",
+  "customCSSBundle": "",
+  "keybinds": [
+    {
+      "key": "F6",
+      "modifiers": [],
+      "action": "toggle-mute"
+    },
+    {
+      "key": "F7",
+      "modifiers": [],
+      "action": "toggle-deafen"
+    },
+    {
+      "key": "F9",
+      "modifiers": [],
+      "action": "toggle-window"
+    }
+  ],
+  "mods": {},
+    "themes": {},
+  "window": {
+    "width": 1200,
+    "height": 800,
+    "x": -1,
+    "y": -1,
+    "maximized": false,
+    "alwaysOnTop": false
+  },
+  "version": "1.0.0"
+}
